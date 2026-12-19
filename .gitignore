@@ -1,0 +1,18 @@
+# Binaries and build outputs
+bin/
+dist/
+build/
+/sigquorum
+/sigquorum-*
+*.exe
+
+# Go test/coverage artifacts
+*.out
+*.test
+coverage.txt
+
+# Local snapshots & OS junk
+.sigquorum/
+*.snapshot.json
+.DS_Store
+Thumbs.db
